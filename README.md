@@ -1,86 +1,74 @@
+# Reza Tanakizadeh
 
-# 💫 About Me:
-Hello! I’m **Reza Tanakizadeh**, AI-native developer experienced in building client and personal projects using tools such as Codex, Cursor, and AI coding assistants. Skilled at translating ideas into working products, directing AI-assisted workflows, testing systems, and delivering efficient, reliable solutions.
+### AI Software Engineer · Building software from idea to production
 
-Whether it’s improving system efficiency, enhancing medical applications, or developing innovative AI products, I’m here to turn your **AI ideas** into reality. Let’s build the future of intelligent systems together! 🚀
+I design, build, evaluate, and deploy software, with a focus on AI-powered products and systems. My work connects application development, AI integration, and production infrastructure: from defining how a system should work to implementing it, checking its behavior, and running it in production.
 
----
+I work with an **AI-native development workflow**, using tools such as Codex, Claude Code, and Cursor throughout development. I define requirements, guide implementation, review code, and verify results against the intended behavior.
 
-## 🌐 Let's Connect:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/reza.tz1999)  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/rezatz)  
+[LinkedIn](https://www.linkedin.com/in/rezatz/) · [Explore my repositories](https://github.com/mertz1999?tab=repositories)
 
----
+## What I build
 
-# 💻 My Tech Stack:
-<p align="center">
-    <img src="https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white" />
-    <img src="https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54" />
-    <img src="https://img.shields.io/badge/FastAPI-005571?style=flat&logo=fastapi" />
-    <img src="https://img.shields.io/badge/opencv-%23white.svg?style=flat&logo=opencv&logoColor=white" />
-    <img src="https://img.shields.io/badge/ros-%230A0FF9.svg?style=flat&logo=ros&logoColor=white" />
-    <img src="https://img.shields.io/badge/mysql-%2300000f.svg?style=flat&logo=mysql&logoColor=white" />
-    <img src="https://img.shields.io/badge/Keras-%23D00000.svg?style=flat&logo=Keras&logoColor=white" />
-    <img src="https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=flat&logo=PyTorch&logoColor=white" />
-    <img src="https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=flat&logo=TensorFlow&logoColor=white" />
-    <img src="https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=flat&logo=numpy&logoColor=blue" />
-    <img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white" />
-    <img src="https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=flat&logo=kubernetes&logoColor=white" />
-    <img src="https://img.shields.io/badge/Azure-%230072C6.svg?style=flat&logo=microsoft-azure&logoColor=white" />
-    <img src="https://img.shields.io/badge/NLP-%23EA4335.svg?style=flat&logo=google" />
-    <img src="https://img.shields.io/badge/Hugging%20Face-%23FFD300.svg?style=flat&logo=huggingface&logoColor=black" />
-    <img src="https://img.shields.io/badge/Linux-%23FCC624.svg?style=flat&logo=linux&logoColor=black" />
-    <img src="https://img.shields.io/badge/Prometheus-%23E6522C.svg?style=flat&logo=prometheus&logoColor=white" />
-    <img src="https://img.shields.io/badge/Grafana-%23F46800.svg?style=flat&logo=grafana&logoColor=white" />
-    <img src="https://img.shields.io/badge/postgresql-%23336791.svg?style=flat&logo=postgresql&logoColor=white" />
-    <img src="https://img.shields.io/badge/Computer%20Vision-%230072C6.svg?style=flat&logo=opencv" />
-    <img src="https://img.shields.io/badge/Generative%20Models-%23FF6F00.svg?style=flat&logo=tensorflow" />
-</p>
+- **AI applications and agents:** LLM integrations, retrieval-augmented generation (RAG), tool use, MCP integrations, and workflow automation.
+- **Software around the AI:** user interfaces, backend services, APIs, authentication, integrations, and persistent data.
+- **Systems ready to operate:** containerized services, CI/CD, cloud deployments, monitoring, and automated validation.
+- **Applied machine learning:** computer vision, document processing, object detection, and medical imaging.
 
----
+## How I work
 
-# 📊 GitHub Stats:
-<p align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=mertz1999&theme=dark&hide_border=false&include_all_commits=true&count_private=true" />
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=mertz1999&theme=dark&hide_border=false" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mertz1999&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" />
-</p>
+**Define → Design → Implement → Evaluate → Deploy → Improve**
 
----
+| Stage | My focus |
+| --- | --- |
+| Define & design | Understand the problem, set success criteria, and choose the architecture and integrations. |
+| Implement | Build the application and AI workflows, using coding agents with clear requirements and code review. |
+| Evaluate | Check functionality, model behavior, and failure cases against the task's success criteria. |
+| Deploy & improve | Ship the system, monitor its behavior, and iterate on reliability and usability. |
 
-# 💼 Work Experience:
+## Selected projects
 
-### **AI Software Engineer**  
-**DeepSpring** | April 2024 – Present  
-**Location**: United States  
-- Architecting scalable AI systems, integrating **LLMs** and **RAG-based services** for real-time medical knowledge access.
-- Managing and scaling **Kubernetes clusters** across **Azure**, **AWS**, and **DigitalOcean**, optimizing for **cost-efficiency** and **security**.
-- Building **CI/CD pipelines**, streamlining the deployment and testing of AI modules.
-- Developing **AI agents** for healthcare claims, using **ICD code detection** and **RAG** solutions to improve claim accuracy and reduce rejections.
+### [Luma Assistant](https://github.com/mertz1999/luma-assistant)
 
-### **Computer Vision Engineer**  
-**DeepMeds** | September 2022 – April 2024  
-**Location**: Sydney, Australia  
-- Developed **GAN-based** medical image translation tools, achieving up to **96% accuracy** in EEG signal analysis and **86% accuracy** in medical image segmentation.
-- Worked on **CT-scan segmentation** and **YOLO-based dental detection** for **medical image analysis**.
+A self-hosted workspace for coding agents, with a browser interface for Codex and Claude Code, scheduled agents, terminals, MCP integrations, and persistent session history.
 
-### **Computer Vision Engineer**  
-**Nove** | January 2022 – June 2022  
-**Location**: Tehran, Iran  
-- Enhanced **YOLOv7** for **smoke detection**, achieving a **5% accuracy boost**.
-- Implemented **real-time ball detection** and **face verification** models with high **accuracy** for video processing.
+**Engineering scope:** React and TypeScript interface, Express backend, streaming events, SQLite persistence, authentication, and deployment tooling.
 
----
+### [TokenMeter](https://github.com/mertz1999/TokenMeter)
 
-# 🏆 Achievements and Certifications:
-- **1st Place** in **Iran's National Elites Foundation - Rahneshan** Competition.
-- **Certifications** in:
-  - **Git** (Advanced Developer)
-  - **MATLAB** (Signal Processing)
-  - **Self-Driving Cars** (Specialization)
-  - **Data Science** (Elementary)
+A macOS menu bar app for checking Claude Code and Codex CLI subscription usage, remaining allowance, and reset times. A focused developer tool built in Swift.
 
----
+### [Dual Authentication](https://github.com/mertz1999/Dual-Authentication)
 
-# 🎯 Let's Build the Future Together:
-I’m always excited to collaborate on **AI-driven projects** requiring **deep technical expertise** and **creative problem-solving**. Let's **optimize** your AI systems, **build cutting-edge applications**, and **scale** them efficiently. Reach out, and let’s make it happen!
+A FastAPI application combining face and iris recognition, connecting computer vision models to an API and user verification workflow.
+
+### [TrackNetV3 — PyTorch](https://github.com/mertz1999/TrackNetV3-Pytorch)
+
+Modified TrackNet models for ball tracking in video, with training, inference, and evaluation charting workflows.
+
+## Experience
+
+**AI Software Engineer · DeepSpring · April 2024–present**  
+Building AI systems and services involving LLMs, agents, RAG, document processing, and healthcare workflows. My work also includes authentication, automated validation, CI/CD, Kubernetes, and cloud infrastructure.
+
+**Computer Vision Engineer · DeepMeds · September 2022–April 2024**  
+Worked on medical image translation, CT segmentation, dental detection, EEG analysis, and annotation tools.
+
+**Computer Vision Engineer · Nove · January–June 2022**  
+Worked on object detection, face verification, and video tracking systems.
+
+## Tools I use
+
+| Area | Technologies |
+| --- | --- |
+| Applications | Python, TypeScript, React, Express, FastAPI, SQLite |
+| AI systems | LLMs, RAG, MCP, LangChain, LangGraph, Ollama |
+| Machine learning | PyTorch, OpenCV, YOLO |
+| Delivery & operations | Docker, Kubernetes, CI/CD, Azure, AWS, DigitalOcean, Prometheus, Grafana |
+| AI development | Codex, Claude Code, Cursor |
+
+## Work with me
+
+I’m interested in building useful software, especially products where AI needs to work as part of a complete, reliable system.
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/rezatz/)
