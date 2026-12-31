@@ -1,0 +1,15 @@
+{
+  "name": "reza-tanaki",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs",
+    "verify": "node scripts/verify.mjs",
+    "test": "npm run check && npm run build && npm run verify",
+    "start": "npm run build && node scripts/serve.mjs",
+    "preview": "node scripts/serve.mjs"
+  }
+}
